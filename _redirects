@@ -32,3 +32,4 @@
 /feed/* / 301
 /munkaink /portfolio 301
 /munkaink/ /portfolio 301
+/author/* /rolam 301
